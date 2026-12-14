@@ -1,0 +1,4 @@
+.env
+*.sqlite
+*.zip
+.DS_Store
